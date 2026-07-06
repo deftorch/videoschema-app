@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap");
+
+:root {
+  /* --- Token warna: studio edit gelap, bukan cream/serif default AI. --- */
+  --bg: #14151a;
+  --panel: #1c1e24;
+  --panel-raised: #23262e;
+  --border: #2a2d35;
+  --text: #e8e6e1;
+  --text-muted: #8b8f98;
+  --accent: #f2a71b; /* amber — timecode/tally light, sesuai subjek editing */
+  --accent-dim: #4a3a17;
+  --branch: #4fb3d9; /* cyan dingin — jalur cabang di version graph */
+  --danger: #e2574c;
+  --success: #56b872;
+
+  --font-display: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "SF Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}

@@ -1,0 +1,40 @@
+{
+  "name": "videoschema-ai",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "remotion:studio": "remotion studio src/remotion.tsx"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^1.0.0",
+    "@ai-sdk/react": "^1.0.0",
+    "@neondatabase/serverless": "^0.10.4",
+    "@remotion/bundler": "^4.0.485",
+    "@remotion/cli": "^4.0.485",
+    "@remotion/google-fonts": "^4.0.485",
+    "@remotion/renderer": "^4.0.485",
+    "ai": "^4.0.0",
+    "drizzle-orm": "^0.38.3",
+    "fast-json-patch": "^3.1.1",
+    "nanoid": "^5.0.9",
+    "next": "^15.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.485",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "drizzle-kit": "^0.30.1"
+  }
+}
